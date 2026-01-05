@@ -1,0 +1,10 @@
+
+User-agent: *
+Disallow: 
+Disallow: /vendor
+Disallow: /admin
+Disallow: /assets
+Disallow: /config
+Disallow: /includes
+Disallow: /temp
+Sitemap: https://hirenestgloball.com/sitemap.xml
